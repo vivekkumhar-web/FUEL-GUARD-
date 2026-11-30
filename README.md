@@ -50,7 +50,7 @@ Fuel Guard measures the fuel amount entering the tank using a simple flow sensor
 
 ## **Fuel Guard Prototype**
 
-![Fuel Guard Prototype](./Fuel Guard prototype.jpeg)
+![Fuel Guard Prototype](./Fuel_Guard_Prototype.jpeg)
 
    
 
