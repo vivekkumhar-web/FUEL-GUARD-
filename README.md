@@ -48,7 +48,9 @@ Fuel Guard measures the fuel amount entering the tank using a simple flow sensor
 - Fuel quality checking
 - Mobile app monitoring
 
-![Fuel Guard Prototype](./3XrLDtImuYBmvnt9xh7C-rxG0TA9pLs2VCVmNKzN3y54HB11sFWdvaoUqKRVvbZFPAQAD2aLaJ2lm0V9D3y32lPvMQxJlNk3Fjtc7PVxfXb4v6ZHdZ2KBzoTde-YHjyDQpD0KrF84Lcs5nJO2TkOvKylwxXa6A3eWtwzXSH8oM7pwgIGHz6YrA7MRrfIjVsv.jpeg)
+## **Fuel Guard Prototype**
+
+![Fuel Guard Prototype](./Fuel Guard prototype.jpeg)
 
    
 
