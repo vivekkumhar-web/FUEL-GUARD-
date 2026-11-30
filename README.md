@@ -34,6 +34,22 @@ Fuel Guard measures the fuel amount entering the tank using a simple flow sensor
 4. The measured fuel quantity is displayed on the LCD.
 5. Fuel readings are also sent to the Blynk IoT platform through Wi-Fi.
 
+## Advantages
+
+1. Helps users check the actual quantity of fuel entering the vehicle tank.
+2. Provides real-time fuel measurement.
+3. Displays fuel quantity in litres.
+4. Uses simple and affordable electronic components.
+5. Improves transparency and user awareness during refuelling.
+
+## Future Scope
+
+- Better fuel measurement accuracy
+- Fuel quality checking
+- Mobile app monitoring
+
+
+
    
 
 
