@@ -20,7 +20,7 @@ Fuel Guard measures the fuel amount entering the tank using a simple flow sensor
 
 ## Key Features
 - Real-Time Fuel Measurement.
-- Accurate Fuel Flow Tracking.
+- Fuel Flow Monitoring.
 - ESP8266-Based Smart Monitoring.
 - Digital Fuel Quantity Display in Litres.
 - Simple and User-Friendly Design.
